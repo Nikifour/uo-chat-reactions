@@ -46,6 +46,17 @@
   opacity: 1;
 }
 
+/*
+ * Сообщения, склеенные модулем DF Chat Enhancements («Chat Merge»): у ведущего
+ * он сжимает шапку второго и следующих сообщений до нулевой высоты, и кнопки
+ * в ней перестают ловить мышь. Возвращаем шапке высоту по содержимому.
+ * #chat-log в селекторе нужен, чтобы перевесить правило того модуля.
+ */
+:is(.chat-popout, #chat-log, .chat-log) .chat-message.message:is(.dfce-cm-middle, .dfce-cm-bottom) > .message-header,
+:is(.chat-popout, #chat-log, .chat-log) .chat-message.message:is(.dfce-cm-middle, .dfce-cm-bottom) > .message-header .message-metadata {
+  height: auto;
+}
+
 /* Значки под сообщением. Цвета от цвета текста — чат бывает и светлым, и тёмным. */
 /*
  * position: relative — чтобы строка лежала поверх фона сообщения. dnd5e 5

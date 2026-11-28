@@ -2,6 +2,10 @@
 
 One section per version, newest first.
 
+## 1.3.2 — 2026-11-29
+
+- Alongside the DF Chat Enhancements module, the GM can now react to, reply to and save to favourites the second and later messages in a row from one author. That module merges such messages and, for the GM, squeezes their header so its buttons did not catch the mouse.
+
 ## 1.3.1 — 2026-11-21
 
 - With the dnd5e 5 system, the reactions under a message now respond to the mouse: you can see who reacted, a click adds or takes back a reaction, and the reply counter takes you to the replies. The message background drawn by that system was covering them.
